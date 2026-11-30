@@ -79,3 +79,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   It gives a nonempty control and states what a future calculation would need to certify.
 - [Cycle 36](cycle-36.md) fixes the elliptic marking and checks an explicit nonempty control over a finite field.
   The mixed test screens 113,526 pairs of rational points by their norms and remains inconclusive.
+- [Cycle 37](cycle-37.md) checks six finite claims about the marking and explicit control in Lean.
+  Lean rejects the wrong ordering of the control fibres. The mixed intersection remains open.
