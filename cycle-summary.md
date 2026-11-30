@@ -127,4 +127,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [A specialization test for disjoint Abel–Jacobi translates](notes/specializing-point-differences-on-the-fermat-quartic.md) matches four residual sections to the proper point-difference incidence and recovers all 476 diagonal pairs at zero shift.
   Pairwise disjointness over the complex numbers awaits independent review of the comparison.
 
+- [The dimension of all marked Fermat theta triples](notes/uniform-finiteness-of-marked-theta-triples.md) covers 15 classes by earlier fourfold emptiness and the last by a smooth pair and an outside point in the finite model.
+  The comparison to all complex triples awaits independent review.
+
 [The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.
