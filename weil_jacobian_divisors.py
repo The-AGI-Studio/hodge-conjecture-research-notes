@@ -138,12 +138,12 @@ def jet_rows(point, length, degree):
     return tuple(zip(*monomials))
 
 
-def section_matrix(a, b):
+def section_matrix(a, b, section=line_section):
     require(len(a) == len(b), "comparison divisors have the same degree")
     line_powers = {}
     for point, count in Counter(a).items():
         y = point[1] if point[2] else None
-        multiplicity = line_section(y)[point]
+        multiplicity = section(y)[point]
         copies = (count + multiplicity - 1) // multiplicity
         line_powers[y] = max(line_powers.get(y, 0), copies)
     degree = sum(line_powers.values())
@@ -152,7 +152,7 @@ def section_matrix(a, b):
         degree = 2
     zeros = Counter()
     for y, copies in line_powers.items():
-        for point, count in line_section(y).items():
+        for point, count in section(y).items():
             zeros[point] += copies * count
     zeros.subtract(a)
     require(min(zeros.values()) >= 0, "denominator vanishes on the first divisor")
