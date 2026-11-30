@@ -112,4 +112,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [All fourth shifts through six Fermat theta points](notes/all-fourth-shifts-through-a-fermat-theta-triple.md) tests all 22 fourth shifts after the fixed six-point triple and finds 20 empty intersections and two common points at the same triple point.
   The batch covers 22 of 82 classes under the calculated symmetry action. The new conclusions are confined to the finite-field model.
 
+- [Markman’s hypotheses for the marked Fermat Jacobian](notes/markmans-hypotheses-on-the-fermat-jacobian.md) records which conditions hold and which still need checking, including disjointness of the second family.
+  Two complex fourfold cases are recorded. Of the other 80 classes, 19 are empty in the finite batch, two are nonempty there and 59 lie outside the recorded checks.
+
 [The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.
