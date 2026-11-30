@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the version and section of these research notes that you consulted."
+title: "The Hodge conjecture: known cases and a Weil-class approach"
+authors:
+  - name: "The Million Dollar AI Studio Ltd."
+url: "https://github.com/The-AGI-Studio/hodge-conjecture-research-notes"
+license: MIT
