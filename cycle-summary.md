@@ -75,3 +75,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   It rejects a wrong degree factor, while the geometric argument rests on the cited results.
 - [Cycle 34](cycle-34.md) maps all 33 earlier cycles to the exact statements they support and the next missing step.
   It ranks three obstacles and explains which ones require new geometry beyond the present calculations.
+- [Cycle 35](cycle-35.md) specifies a written test for the mixed quadruple using three exact divisor-class comparisons.
+  It gives a nonempty control and states what a future calculation would need to certify.
