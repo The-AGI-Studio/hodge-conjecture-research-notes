@@ -6,7 +6,7 @@
 
 ## Test at the parameter one quarter
 
-Use the integral map $`f=13G^{-1}`$ from the deformed torus to the original product. It maps the period lattice to itself and satisfies $`fJ_t=J_0f`$. Its determinant is nonzero. In this setting the resulting holomorphic homomorphism is an algebraic isogeny. Pull back each original graph-divisor difference along $`f`$ and divide its cohomology class by $`169`$. [Milne, Abelian Varieties, Theorem 2.8](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+Use the integral map $`f=13G^{-1}`$ from the deformed torus to the original product. It maps the period lattice to itself and satisfies $`fJ_t=J_0f`$. Its determinant is nonzero. The two complex tori are polarizable, and the integral lattice map induces a holomorphic homomorphism with finite kernel. [Milne’s equivalence](https://www.jmilne.org/math/CourseNotes/AV.pdf#page=20) between polarizable complex tori and complex abelian varieties makes this an algebraic isogeny. Pull back each original graph-divisor difference along $`f`$ and divide its cohomology class by $`169`$.
 
 For the first failed class the exact formula is
 
