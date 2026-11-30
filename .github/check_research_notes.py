@@ -1,6 +1,6 @@
-# Checks the fixed opening bytes, the existence and source mentions of listed relative paths,
-# and reproduction of the reported Cycle 1 output. Link syntax and rendered navigation
-# are checked separately in a signed-out browser.
+# Checks the fixed title, question and first-screen disclosure bytes, the existence and
+# source mentions of listed relative paths, and the reported Cycle 1 output. The checker
+# leaves link syntax, fixed external destinations and rendered navigation to signed-out review.
 
 from pathlib import Path
 import subprocess
@@ -9,9 +9,9 @@ from tempfile import TemporaryDirectory
 
 
 README_OPENING = (
-    b"# The Hodge conjecture: known cases and a Weil-class approach\n\n"
-    b"The Hodge conjecture asks whether every rational cohomology class of type (p,p) on a smooth projective complex variety can be written as a rational linear combination of classes of algebraic cycles. It remains open. These notes study Weil classes and abelian varieties. The later research includes the Fermat quartic Jacobian and finite-field searches. Producing the required algebraic cycles over the complex numbers remains a separate mathematical task.\n\n"
-    b"This is research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.\n\n"
+    b'# The Hodge conjecture: known cases and a Weil-class approach\n\n'
+    b'The Hodge conjecture asks whether every rational cohomology class of type (p,p) on a smooth projective complex variety can be written as a rational linear combination of classes of algebraic cycles. It remains open.\n\n'
+    b'This is research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.\n\n'
 )
 EXPECTED_RELATIVE_PATHS = {
     "README.md": ("ground-map.md", "cycle-01.md", "weil_fourfold.py", "CITATION.cff", "LICENSE"),
