@@ -41,6 +41,7 @@ The general rational Hodge conjecture remains open. Clay lists it as unsolved, a
 - [Cycle 30, two order-five subgroups on the Fermat Jacobian](cycle-30.md)
 - [Cycle 31, the machine-checked five-torsion arithmetic](cycle-31.md)
 - [Cycle 32 · Four theta translates on the Fermat Jacobian](cycle-32.md)
+- [Cycle 33 · Checking the theta-intersection arithmetic in Lean](cycle-33.md)
 - [Sources and version checks](sources.md)
 
 Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
