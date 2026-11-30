@@ -13,6 +13,7 @@ The general rational Hodge conjecture remains open. Clay lists it as unsolved, a
 - [Cycle 3, the transfer on a non-split fourfold](cycle-03.md)
 - [Cycle 4, graph-divisor classes under deformation](cycle-04.md)
 - [Cycle 5, replacing the first failed graph divisor](cycle-05.md)
+- [Cycle 6, the transfer outside the original isogeny class](cycle-06.md)
 - [Sources and version checks](sources.md)
 
 Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
