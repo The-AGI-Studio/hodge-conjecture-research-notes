@@ -1,0 +1,13 @@
+# Hodge conjecture research notes
+
+The Hodge conjecture asks whether every rational cohomology class of type $`(p,p)`$ on a smooth projective complex variety comes from a rational linear combination of algebraic cycles. This is research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.
+
+## Status on 30 November 2026
+
+The general rational Hodge conjecture remains open. Clay lists it as unsolved, and the recent literature checked for this cycle yields no verified general resolution. Important special cases have moved. Eyal Markman's work covers abelian fourfolds, and his ICM survey records the consequence through abelian dimension five. OpenAI posted a claim for all complex abelian varieties of CM type and a Lean artifact with that scope. James Milne independently sketches the argument in his November notes. Pol van Hoften and Jack Sempliner present a follow-up proof that reworks parts of the argument, including the theta calculation via the doubling method. We inspected these sources. A local Lean replay and a line-by-line referee verdict for the CM preprint remain unverified in this cycle. The CM case concerns a specific class of abelian varieties. [Clay status](https://www.claymath.org/millennium/hodge-conjecture/) · [Markman, ICM survey](https://arxiv.org/abs/2509.23403v2) · [CM manuscript](https://github.com/openai/math/tree/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026) · [Lean scope](https://github.com/openai/math/blob/main/lean/docs/032.md) · [Milne's exposition](https://www.jmilne.org/math/xnotes/HTS.pdf) · [Van Hoften and Sempliner](https://hexagonmath.org/2610.00259v2)
+
+- [Statement, known cases and open approaches](ground-map.md)
+- [Cycle 1, ranked research directions and the split fourfold calculation](cycle-01.md)
+- [Exact calculation in Python](weil_fourfold.py)
+
+Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
