@@ -61,3 +61,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   A reflected plane fails positivity, and the required sheaf data on the Fermat curve remain open.
 - [Cycle 27](cycle-27.md) checks the marked-period arithmetic in Lean.
   The reflected plane has one negative direction and fails the three-positive-direction test.
+- [Cycle 28](cycle-28.md) joins the Fermat and elliptic-product periods by a path with minimum Gram entry eight ninths.
+  A detour with the same endpoints has a negative midpoint entry.
