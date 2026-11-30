@@ -31,6 +31,7 @@ The general rational Hodge conjecture remains open. Clay lists it as unsolved, a
 - [Cycle 21, the machine-checked Hermitian frame change](cycle-21.md)
 - [Cycle 22, following both Weil classes through a deformation](cycle-22.md)
 - [Cycle 23, the machine-checked marked path arithmetic](cycle-23.md)
+- [Cycle 24, the other characteristic classes along the path](cycle-24.md)
 - [Sources and version checks](sources.md)
 
 Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
