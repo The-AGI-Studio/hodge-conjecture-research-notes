@@ -14,7 +14,7 @@ We also tested every curve automorphism in the [monomial list for the Fermat qua
 
 ## 2. An exact comparison at the original place
 
-In the [reduction with elliptic point $`(5,5)`$](../cycle-45.md#the-marked-place), every nonzero $`kQ`$ is rational. By uniqueness, any ordered pair representing it over the algebraic closure would be fixed by Frobenius and hence rational. The enumeration uses the 476 rational points of the smooth plane quartic. After comparing the three elliptic norms, it tests each survivor by the [full divisor-class comparison](../cycle-38.md#use-an-exact-comparison).
+At the [original place](../cycle-45.md#the-marked-place), with elliptic point $`(5,5)`$, every nonzero $`kQ`$ is rational. By uniqueness, any ordered pair representing it over the algebraic closure would be fixed by Frobenius and hence rational. The enumeration uses the 476 rational points of the smooth plane quartic. After comparing the three elliptic norms, it tests each survivor by the [full divisor-class comparison](../cycle-38.md#use-an-exact-comparison).
 
 | Shift | Ordered pairs with the required norms | Exact class matches |
 | --- | ---: | ---: |
