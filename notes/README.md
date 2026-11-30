@@ -70,6 +70,7 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [A triple intersection in characteristic 19](../cycle-42.md) | Finds six rational triple points for one Fermat reduction and accounts for the full length of six. | The computation treats one marking of the reduced curve. |
 | [Tangent determinants in Lean](../cycle-43.md) | Checks the six tangent determinants and length arithmetic in Lean. | The finite search and geometry lie outside these declarations. |
 | [Matching the six Fermat points to the specialized divisor equations](specialized-fermat-divisor-equations.md) | Replays the six points and matches the finite equations with the relative family. | The equations supply inputs to the separate complex comparison. |
+| [A second mixed quadruple of Fermat theta translates](second-mixed-quadruple-of-fermat-theta-translates.md) | Tests a different fourth shift at the same six points and matches its specialization. | The complex deduction for this orbit awaits independent review. |
 
 ## What remains over the complex numbers
 

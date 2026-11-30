@@ -102,3 +102,8 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Pull request #2 is open for independent readers.
 - [Matching the six Fermat points to the specialized divisor equations](notes/specialized-fermat-divisor-equations.md) checks the six points and the signs of the shifts.
   Reversing one shift fails. The complex deduction remains with the independent reviewer.
+
+- [A second mixed quadruple of Fermat theta translates](notes/second-mixed-quadruple-of-fermat-theta-translates.md) tests a new fourth shift and finds zero possible partners at all six finite-field points.
+  The repeated-shift comparison finds all six known partners. The specialization is matched and the complex deduction awaits review.
+
+[The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.
