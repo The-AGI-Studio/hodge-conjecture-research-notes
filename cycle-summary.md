@@ -70,6 +70,8 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [Cycle 31](cycle-31.md) checks the five-torsion grid, failing pairs and intersection-label counts in Lean.
   It rejects the claim that an elliptic projection with only five points still has twenty-five.
 - [Cycle 32](cycle-32.md) checks four theta translates along the cyclically aligned order-five point on the Fermat Jacobian.
-  The intersection is empty by the degree test, and the degree-two comparison has a common point.
+  The emptiness argument awaits independent review, and the degree-two comparison gives a common point.
 - [Cycle 33](cycle-33.md) checks the fixed-point, torsion and restriction-degree arithmetic in Lean.
   It rejects a wrong degree factor, while the geometric argument rests on the cited results.
+- [Cycle 34](cycle-34.md) maps all 33 earlier cycles to the exact statements they support and the next missing step.
+  It ranks three obstacles and explains which ones require new geometry beyond the present calculations.
