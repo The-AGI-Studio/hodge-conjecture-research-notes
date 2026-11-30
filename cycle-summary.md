@@ -96,3 +96,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 
 - [Four theta translates on the Fermat quartic](four-theta-translates-fermat-quartic.md) gives the restriction-degree argument for one orbit of four translates.
   A different marking gives an explicit common point. The note locates both examples relative to Markman’s hypotheses.
+- [Cycle 45](cycle-45.md) finds a place above 19 where the prescribed complex marking reduces to the tested coordinates.
+  The proper incidence model compares the four translated divisors. The complex deduction awaits independent review.
