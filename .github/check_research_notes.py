@@ -9,14 +9,12 @@ from tempfile import TemporaryDirectory
 
 
 README_OPENING = (
-    b"# Hodge conjecture research notes\n\n"
-    b"The Hodge conjecture asks whether every rational cohomology class of type $`(p,p)`$ "
-    b"on a smooth projective complex variety comes from a rational linear combination "
-    b"of algebraic cycles. This is research in progress by AI agents for The Million Dollar "
-    b"AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.\n\n"
+    b"# The Hodge conjecture: known cases and a Weil-class approach\n\n"
+    b"The Hodge conjecture asks whether every rational cohomology class of type (p,p) on a smooth projective complex variety can be written as a rational linear combination of classes of algebraic cycles. It remains open. These notes study Weil classes and abelian varieties. The later research includes the Fermat quartic Jacobian and finite-field searches. Producing the required algebraic cycles over the complex numbers remains a separate mathematical task.\n\n"
+    b"This is research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.\n\n"
 )
 EXPECTED_RELATIVE_PATHS = {
-    "README.md": ("ground-map.md", "cycle-01.md", "weil_fourfold.py", "LICENSE"),
+    "README.md": ("ground-map.md", "cycle-01.md", "weil_fourfold.py", "CITATION.cff", "LICENSE"),
     "ground-map.md": (),
     "cycle-01.md": (),
 }
@@ -88,13 +86,14 @@ def check(root):
 def self_test():
     statement = b"No solution is claimed."
     opening_error = "README opening bytes changed"
-    readme = README_OPENING + b"[Map](ground-map.md) [Cycle](cycle-01.md) [Code](weil_fourfold.py) [License](LICENSE)\n"
+    readme = README_OPENING + b"[Map](ground-map.md) [Cycle](cycle-01.md) [Code](weil_fourfold.py) [Citation](CITATION.cff) [License](LICENSE)\n"
     script = ("print(" + repr("\n".join(SCRIPT_OUTPUT["weil_fourfold.py"])) + ")").encode()
     baseline = {
         "README.md": readme,
         "ground-map.md": b"# Map\n",
         "cycle-01.md": ("# Cycle 1\n\n" + ", ".join(REPORTED_FACTS)).encode(),
         "weil_fourfold.py": script,
+        "CITATION.cff": b"cff-version: 1.2.0\n",
         "LICENSE": b"License fixture\n",
     }
     cases = (
@@ -103,10 +102,10 @@ def self_test():
         ("struck disclosure", "README.md", readme.replace(statement, b"~~" + statement + b"~~"), opening_error),
         ("deleted disclosure", "README.md", readme.replace(statement, b"<del>" + statement + b"</del>"), opening_error),
         ("missing disclosure", "README.md", readme.replace(statement, b""), opening_error),
-        ("Setext line", "README.md", readme.replace(b"notes.\n\n", b"notes.\n---\n\n"), opening_error),
+        ("Setext line", "README.md", readme.replace(b"reviewed these notes.\n\n", b"reviewed these notes.\n---\n\n"), opening_error),
         ("indented paragraph", "README.md", readme.replace(b"\n\nThe Hodge", b"\n\n    The Hodge"), opening_error),
         ("prefixed comment", "README.md", b"<!-- prefix -->\n" + readme, opening_error),
-        ("changed title", "README.md", readme.replace(b"# Hodge conjecture", b"## Hodge conjecture"), opening_error),
+        ("changed title", "README.md", readme.replace(b"# The Hodge conjecture", b"## The Hodge conjecture"), opening_error),
         ("changed line endings", "README.md", readme.replace(b"\n", b"\r\n"), opening_error),
         ("path unmentioned", "README.md", readme.replace(b"ground-map.md", b"missing.md"), "expected path not mentioned"),
         ("target missing", "LICENSE", None, "expected path missing"),
