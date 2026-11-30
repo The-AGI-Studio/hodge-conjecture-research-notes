@@ -89,3 +89,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The nonsplit control passes and no mixed candidate passes all three tests. Intersection points over larger fields remain open.
 - [Cycle 41](cycle-41.md) checks both point counts, the conjugate pair and a nonsplit control matrix in Lean.
   The point counts trust the native evaluator, and kernel reduction rejects a false control rank. The mixed search remains separate.
+- [Cycle 42](cycle-42.md) finds six rational triple points for one Fermat reduction and accounts for the full length of six.
+  The fourth translate misses all six in that marking. Matching the reduction to the complex marking remains open.
