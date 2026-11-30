@@ -65,3 +65,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   A detour with the same endpoints has a negative midpoint entry.
 - [Cycle 29](cycle-29.md) checks the graph matrix, the positivity inputs and both midpoints in Lean.
   It rejects the claim that the detour's first midpoint entry was positive.
+- [Cycle 30](cycle-30.md) constructs two order-five subgroups on the Fermat Jacobian with twenty-five distinct sums.
+  The finite checks pass for the chosen pair, and 92 triple and 506 quadruple theta-intersection tests remain.
