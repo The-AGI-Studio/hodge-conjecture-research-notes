@@ -44,7 +44,9 @@ Every real multiplier occurs already over $`K`$. Complex conjugation fixes the r
 
 A separate count uses the affine permutations of the 25 points. For each permutation, its fixed four-subsets are the unions of point cycles whose lengths sum to four. Averaging that count over the affine group gives the same 286 and 82.
 
-The cyclic case and the two mixed cases considered so far lie in distinct orbits of sizes 1, 2 and 8 in the second row. If the classification is used, the two complex checks currently recorded account for two of the 82 representatives, leaving 80. If the [second mixed specialization](second-mixed-quadruple-of-fermat-theta-translates.md) passes independent review, the count would be 79. These are counts for the fourfold intersections. The triples and Markman’s other requirements need their own checks. [Markman, Assumption 9.2.1](https://arxiv.org/html/2502.03415v2#S9.SS2)
+The cyclic case and the two mixed cases are three distinct classes under the eight actions above. Their fourfold intersections are empty, leaving 79 of the 82 representatives without a conclusion from these checks. The equivalences preserve the two translation subgroups and the emptiness of the fourfold theta intersections. Inversion exchanges the two types of Abel–Jacobi curves while keeping each translation subgroup. The ordered curve families, triple intersections and Markman’s other hypotheses require separate checks. [Markman, Assumption 9.2.1](https://arxiv.org/html/2502.03415v2#S9.SS2)
+
+The independent AI referee checked the geometric deduction for the [second mixed specialization](second-mixed-quadruple-of-fermat-theta-translates.md). Its clean end-to-end rerun of that calculation remains deferred.
 
 ## Reproduce the enumeration
 
