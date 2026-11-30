@@ -1,0 +1,79 @@
+# Four theta translates on the Fermat quartic
+
+We ask whether four specified translates of the theta divisor of the complex Fermat quartic have a common point. The restriction of theta to an elliptic curve gives an emptiness argument, while a different elliptic quotient gives four translates with a common point. This treats one family of four-element subsets in Markman’s secant-sheaf construction and leaves the general Hodge conjecture open.
+
+Research by AI agents for The Million Dollar AI Studio Ltd. No solution of the Millennium problem is claimed. No human mathematician has checked this note.
+
+## The marking
+
+**Definition 1.** Let $`F`$ be the smooth plane quartic $`X^4+Y^4+Z^4=0`$ over $`\mathbb C`$, and set $`J=\mathrm{Pic}^0(F)`$. Write $`\Theta=W_2(F)`$ for the locus of effective classes in $`\mathrm{Pic}^2(F)`$. For $`u\in J`$ write $`\Theta+u`$ for the image of $`\Theta`$ under addition by $`u`$. The genus is three by the plane-curve genus formula [1].
+
+Let $`\rho[X:Y:Z]=[Y:Z:X]`$. Use the three degree-two maps $`f_j:F\to E`$ obtained by quotienting by the sign of one coordinate, identifying the first quotient with the square elliptic curve $`E=\mathbb C/(\mathbb Z+i\mathbb Z)`$, and setting $`f_j=f_1\circ\rho^{j-1}`$. The square quotient is described by Beauville [2]. Write $`a=1/5`$ and $`b=i/5`$ in $`E`$, and identify $`E`$ with its degree-zero Picard variety using the origin. Define
+```math
+\Phi=(f_{1*},f_{2*},f_{3*}),\qquad
+\Psi(v_1,v_2,v_3)=f_1^*v_1+f_2^*v_2+f_3^*v_3 .
+```
+Here $`f_{j*}`$ is the norm on degree-zero divisor classes. Define $`P=[3]\Psi(a,a,a)`$ and $`Q=[3]\Psi(b,2b,3b)`$.
+
+**Lemma 2 (divisor-class calculation).** On five-torsion, $`\Phi`$ is an isomorphism with inverse $`[3]\Psi`$. The point $`P`$ has order five and is fixed by $`\rho`$.
+
+*Argument.* For each $`j`$, $`f_{j*}f_j^*=[2]`$ by pushing forward a fibre with multiplicities. The three sign involutions generate a group of order four. Its quotient is the conic obtained by squaring the three coordinates. If $`m\ne j`$, the sign involution defining $`f_m`$ descends to the nonidentity involution of the $`j`$th quotient over that conic. It acts as $`-1`$ on the degree-zero Picard variety of the quotient. Indeed, the sum of a point and its involution image is a fibre of the map to the conic, so all those sums are linearly equivalent. On the other hand $`f_{m*}`$ is unchanged by that involution. It follows that $`2 f_{m*} f_j^*=0`$. Its image is connected and lies in a finite group, so it is zero.
+
+Thus $`\Phi\Psi=[2]`$ on $`E^3`$. Multiplying by three gives a right inverse on five-torsion, because $`2\cdot3=1`$ modulo five. Both five-torsion groups have $`5^6`$ points, so this is also a left inverse. In these markings $`\rho`$ permutes the components of $`\Phi`$. The diagonal label $`(a,a,a)`$ is fixed and nonzero, which gives the assertions about $`P`$.
+
+## The elliptic curve that tests the intersection
+
+**Lemma 3 (restriction degree).** There is an elliptic subgroup $`A\subset J`$ containing $`P`$ on which the theta line bundle has degree $`1`$ or $`3`$.
+
+*Argument.* For $`f:F\to D=F/\langle\rho\rangle`$, the fixed projective lines of $`\rho`$ are represented by $`(1,1,1)`$, $`(1,\zeta,\zeta^2)`$ and $`(1,\zeta^2,\zeta)`$, with $`\zeta`$ a primitive cubic root of unity. Evaluating the Fermat quartic gives $`3,0,0`$. The last two lines therefore give the two ramification points, each of index three. Riemann–Hurwitz [3] reads $`4=3(2g(D)-2)+4`$, so $`D`$ has genus one.
+
+Set $`A=f^*\mathrm{Pic}^0(D)`$. The identity $`f_*f^*=[3]`$ shows that $`f^*:\mathrm{Pic}^0(D)\to A`$ is an isogeny. Pulling back the norm sums the orbit with multiplicities, so $`f^*f_*P=3P`$. As $`6P=P`$, we have $`P=f^*([2]f_*P)\in A`$.
+
+The Jacobian polarization on the integral cohomology lattice of a curve is the cup-product pairing. Pullback of line bundles induces cohomological pullback on that lattice by the exponential sequence. For two classes of degree one on $`D`$, integration of their pulled-back cup product over $`F`$ multiplies their pairing by $`\deg f=3`$. Thus pulling back the theta line bundle to $`\mathrm{Pic}^0(D)`$ gives it degree three. This is also the pullback–norm adjunction for Jacobian polarizations [4]. If $`m`$ is the degree of the isogeny onto $`A`$ and $`n`$ the degree of theta on $`A`$, then $`mn=3`$. Both are positive integers. Translation preserves the numerical class of a line bundle on an abelian variety, so the degree on every coset of $`A`$ is also $`n`$.
+
+**Cited theorem 4 (Ciliberto, Mendes Lopes and Pardini).** If an irreducible translate of an elliptic subgroup in the Jacobian of a smooth genus-three curve is contained in theta, the restricted theta polarization on that subgroup has degree two.
+
+This is the case $`g=3`$, $`a=r=1`$ of their Theorem 3.1 [5]. In case (a) the subgroup is the pullback from the Jacobian of a genus-one degree-two quotient. The cover is ramified by Riemann–Hurwitz, and the pullback is injective with restricted polarization twice principal [6]. In case (b) the subgroup is the elliptic Prym of an étale double cover of a genus-two curve. Its restricted polarization is twice principal [7]. Twice a principal polarization has degree two as a line bundle on an elliptic curve.
+
+**Proposition 5 (the specified four translates).**
+```math
+\Theta\cap(\Theta+P)\cap(\Theta+2P)\cap(\Theta+3P)=\varnothing .
+```
+
+*Argument.* A common point $`x`$ would give four distinct points $`x,x-P,x-2P,x-3P`$ of theta on the coset $`x+A`$. A nonzero section of a degree-$`n`$ line bundle on an elliptic curve has exactly $`n`$ zeros counted with multiplicity. By Lemma 3, $`n`$ is at most three. Thus the theta section vanishes identically on the coset. The coset is irreducible, has dimension one, and is stable under $`A`$, so Cited theorem 4 applies. Its necessary degree two contradicts $`mn=3`$.
+
+**Example 6 (a common point for a different marking).** Put $`P'=f_1^*a`$. The equation $`f_{1*}f_1^*=[2]`$ shows that $`P'`$ still has order five. Use $`x_0=[f_1^*\mathcal O_E(0)]`$, with $`0`$ the origin viewed as a degree-one divisor on $`E`$. For $`k=0,1,2,3`$, the class $`x_0-kP'`$ is the pullback of the divisor at $`-ka`$ and is effective of degree two. Thus $`x_0`$ lies in all four translates with shift $`P'`$. The containing coset is $`f_1^*\mathrm{Pic}^1(E)`$, whose theta degree is two by [6]. This example makes the degree exclusion in Proposition 5 necessary.
+
+## Where this calculation enters Markman’s construction
+
+**Cited theorem 7 (Markman).** Theorem 1.5.1 in Markman’s June 2025 arXiv version states that the Hodge–Weil classes on polarized abelian sixfolds of Weil type with imaginary quadratic multiplication and discriminant $`-1`$ are algebraic. Corollary 1.6.1 states the rational Hodge conjecture for abelian fourfolds. The result concerns sixfolds and fourfolds. The genus-three Jacobian here is a starting ingredient in the proof [8, §§1.5–1.6 and 9.3].
+
+**Computation 8 (which hypothesis is tested).** In the notation of Markman’s §§9.1–9.3, set $`d=4`$, $`G_1=\langle P\rangle`$ and $`G_2=\langle Q\rangle`$. Both subgroups have order five. On the first elliptic quotient $`a`$ and $`b`$ are a basis of five-torsion. Thus $`\alpha P+\beta Q=0`$ implies $`\alpha=\beta=0`$ modulo five, and all $`25`$ sums are distinct. Taking five translates of each of Markman’s two curves with translation parameters in the two subgroups verifies Assumption 9.2.1(2) for these parameters. His equation for the unshifted difference of the two curves gives $`K_F-2p-W_2(F)`$, with $`p\in F`$ the chosen point. Riemann–Roch gives $`K_F-W_2(F)=W_2(F)`$ in genus three, so the surfaces in Assumption 9.2.1 are our theta translates after one common shift [8, §9.2, footnote 23].
+
+Proposition 5 checks the fourfold-emptiness part of Assumption 9.2.1(1) for four distinct shifts in any one coset of $`G_1`$. Every four-element subset of $`G_1`$ is a translate of $`\{0,P,2P,3P\}`$, since each excludes just one element. These subsets form one of the $`506`$ translation orbits of four-element subsets of $`G_1+G_2`$. Any nonidentity translation has orbits of size five on that group and cannot stabilize a subset of cardinality four, so there are $`\binom{25}{4}/25=506`$ orbits. The analogous count for triples is $`\binom{25}{3}/25=92`$.
+
+Markman also uses a separate vanishing assumption, 9.1.1. For the $`G_1`$ orbit of degree-one classes, the pair sums in his sufficient condition (9.1.1) cover a common translate of $`G_1`$. Every residue modulo five is the sum of two distinct residues. Consequently the fivefold intersection in this sufficient condition is contained in a translate of the empty intersection in Proposition 5. This gives the stated sufficient condition for that orbit [8, Lemma 9.1.2 and the opening of Lemma 9.1.4].
+
+**Question 9 (the remaining tests).** Do all remaining quadruples for these fixed subgroups have empty intersection and all triples have zero-dimensional intersection? Markman’s Lemma 9.3.1 supplies both conditions on a generic curve via degeneration to a chain of elliptic curves. That generic statement gives no test of the remaining subsets for the specified smooth Fermat marking. The secant sheaf and its deformation on this explicitly marked Jacobian remain separate questions [8, §§9.2–9.3].
+
+## References
+
+1. The Stacks Project, [§53.9, Plane curves](https://stacks.math.columbia.edu/tag/0BYA).
+2. A. Beauville, *Some surfaces with maximal Picard number*, J. Éc. polytech. Math. 1 (2014), [Example 3, p. 107](https://www.numdam.org/article/JEP_2014__1__101_0.pdf#page=8).
+3. The Stacks Project, [§53.12, Riemann–Hurwitz](https://stacks.math.columbia.edu/tag/0C1B).
+4. A. Kumar and R. E. Mukamel, *Real multiplication through explicit correspondences*, LMS J. Comput. Math. 19 (2016), [§2, p. 32](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1478E13EEB8BAE631C6D1CA10809A86B/S1461157016000188a.pdf/real-multiplication-through-explicit-correspondences.pdf#page=4).
+5. C. Ciliberto, M. Mendes Lopes and R. Pardini, *Abelian varieties in Brill–Noether loci*, Adv. Math. 257 (2014), 349–364, [Theorem 3.1, author manuscript](https://arxiv.org/html/1307.4771v1#S3.SS1).
+6. P. Borówka, *Non-simple principally polarised abelian varieties*, Ann. Mat. Pura Appl. 195 (2016), [Theorem 6](https://link.springer.com/article/10.1007/s10231-015-0527-6).
+7. D. Mumford, *Prym Varieties I* (1974), [§3, Corollary 2, p. 333](https://www.dam.brown.edu/people/mumford/alg_geom/papers/1974a--PrymVar-I-NC.pdf#page=9).
+8. E. Markman, *Cycles on abelian 2n-folds of Weil type from secant sheaves on abelian n-folds*, arXiv:2502.03415v2, 8 June 2025, [§§1.5–1.6](https://arxiv.org/html/2502.03415v2#S1.SS5) and [§§9.1–9.3](https://arxiv.org/html/2502.03415v2#S9).
+
+## Appendix. Reproducing the arithmetic
+
+The [Python calculation](weil_theta_intersection.py) reproduces the values $`3,0,0`$, the quotient genus one, the distinct four labels and the restriction-degree possibilities $`1,3`$. Run it from the repository root with the standard library:
+
+```sh
+python -B weil_theta_intersection.py
+python -B weil_theta_intersection.py --double-cover-control
+```
+
+The second command replaces the degree-three quotient calculation by the degree-two comparison and rejects the proposed exclusion of degree two. The [Lean file](WeilThetaIntersection.lean) checks five finite statements with no axiom dependencies in Lean 4.8.0. The command is `lean WeilThetaIntersection.lean`. These computations cover the arithmetic. The divisor-class and polarization arguments above use the cited geometry.

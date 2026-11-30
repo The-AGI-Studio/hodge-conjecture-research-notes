@@ -93,3 +93,6 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The fourth translate misses all six in that marking. Matching the reduction to the complex marking remains open.
 - [Cycle 43](cycle-43.md) checks the six tangent determinants and length arithmetic in Lean.
   It rejects a false assertion about the control lines, and the geometry and search remain outside Lean.
+
+- [Four theta translates on the Fermat quartic](four-theta-translates-fermat-quartic.md) gives the restriction-degree argument for one orbit of four translates.
+  A different marking gives an explicit common point. The note locates both examples relative to Markman’s hypotheses.
