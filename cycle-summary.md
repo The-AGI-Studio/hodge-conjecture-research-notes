@@ -83,3 +83,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Lean rejects the wrong ordering of the control fibres. The mixed intersection remains open.
 - [Cycle 38](cycle-38.md) compares 46 split-support candidates in the full reduced Fermat Jacobian.
   None passes all three comparisons. Divisors with nonsplit support and intersection points over extensions remain open.
+- [Cycle 39](cycle-39.md) checks the matrix ranks for the known common point, a switched shift and one mixed candidate in Lean.
+  Lean rejects a false mixed rank. The divisor geometry and the rest of the search lie outside the machine check.
