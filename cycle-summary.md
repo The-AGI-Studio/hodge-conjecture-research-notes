@@ -63,3 +63,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The reflected plane has one negative direction and fails the three-positive-direction test.
 - [Cycle 28](cycle-28.md) joins the Fermat and elliptic-product periods by a path with minimum Gram entry eight ninths.
   A detour with the same endpoints has a negative midpoint entry.
+- [Cycle 29](cycle-29.md) checks the graph matrix, the positivity inputs and both midpoints in Lean.
+  It rejects the claim that the detour's first midpoint entry was positive.

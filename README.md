@@ -37,6 +37,7 @@ The general rational Hodge conjecture remains open. Clay lists it as unsolved, a
 - [Cycle 26, placing the Fermat Jacobian in the marked frame](cycle-26.md)
 - [Cycle 27, the machine-checked Jacobian period arithmetic](cycle-27.md)
 - [Cycle 28, connecting the Fermat and elliptic-product periods](cycle-28.md)
+- [Cycle 29, the machine-checked period path arithmetic](cycle-29.md)
 - [Sources and version checks](sources.md)
 
 Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
