@@ -1,6 +1,6 @@
 # Cycle 38 · Comparing divisor classes in the full Fermat Jacobian
 
-We recovered the actual pairs of points behind the candidates in our finite-field model and checked all three class equalities for each candidate. The known common point passed, while none of the 46 mixed candidates passed all three comparisons. This rules out candidates made entirely from points in the base field of the model and leaves the complex intersection open.
+We recovered the actual pairs of points behind the candidates in our finite-field model and checked all three class equalities for each candidate. The known common point passed, while none of the 46 mixed candidates passed all three comparisons. This rules out a simultaneous match among the tested mixed markings when the base divisor and all three partner divisors are sums of points over the model’s base field, while cases with conjugate support and the complex intersection remain open.
 
 ## Use an exact comparison
 
