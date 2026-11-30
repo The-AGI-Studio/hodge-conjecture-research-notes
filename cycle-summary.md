@@ -121,4 +121,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [The point-difference test for the second Fermat family](notes/point-difference-test-for-the-second-fermat-family.md) finds why the cyclic fixed-point argument fails and checks all four nonzero shifts in the finite-field model.
   No exact point difference survives. The comparison needed for complex disjointness awaits independent review.
 
+- [Lifting a quarter-turn theta witness modulo 361](notes/quarter-turn-theta-lift-modulo-361.md) finds rank eight for the lift equations and nine after adjoining their constants.
+  The fourth-translate witness fails to lift at this precision. The repeated-translate control lifts and the deliberately perturbed control fails.
+
 [The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.
