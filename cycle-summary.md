@@ -106,4 +106,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [A second mixed quadruple of Fermat theta translates](notes/second-mixed-quadruple-of-fermat-theta-translates.md) tests a new fourth shift and finds zero possible partners at all six finite-field points.
   The repeated-shift comparison finds all six known partners. The specialization is matched and the complex deduction awaits review.
 
+- [Symmetries of the marked Fermat theta translates](notes/symmetries-of-the-marked-fermat-theta-translates.md) reduces the 506 translation orbits to 286 under holomorphic symmetries and 82 when coefficient conjugation is allowed.
+  The axis swap is rejected. Under the larger symmetry group, 80 fourfold cases still need a representative with a recorded complex conclusion.
+
 [The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.

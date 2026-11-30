@@ -56,6 +56,7 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [Theta restriction arithmetic in Lean](../cycle-33.md) | Checks the fixed-point, torsion and restriction-degree arithmetic in Lean. | The Jacobian geometry is outside Lean. |
 | [The mixed theta intersection criterion](../cycle-35.md) | Specifies a written test for the mixed quadruple using three exact divisor-class comparisons. | The criterion leaves the mixed existence question open. |
 | [Four theta translates on the Fermat quartic](../four-theta-translates-fermat-quartic.md) | Gives the restriction-degree argument for one orbit of four translates. | It checks one four-subset orbit and the first family in §9.1. The other geometric requirements remain. |
+| [Symmetries of the marked Fermat theta translates](symmetries-of-the-marked-fermat-theta-translates.md) | Counts 286 classes of quadruples under holomorphic equivalence and 82 when field conjugation is allowed. | The count organizes the quadruple checks for this marking. The remaining intersections require separate tests. |
 
 ## Finite-field searches
 
