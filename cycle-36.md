@@ -1,6 +1,6 @@
 # Cycle 36 · A finite test for the mixed theta translates
 
-We tested four shifted theta divisors using an exact choice of the elliptic points that define the shifts. The control gave a shared point, while the mixed test left some candidates after the first comparison. This checks a finite reduction of the Fermat example and leaves the intersection over the complex numbers open.
+We tested four shifted theta divisors using an exact choice of the elliptic points that define the shifts. Over the finite field, the control gave a shared point, and the mixed test left matching norm triples for 12 of the 16 candidate markings. This checks a finite reduction of the Fermat example and leaves the intersection over the complex numbers open.
 
 ## Fix the elliptic marking
 
@@ -27,7 +27,7 @@ First use the control $`P'=f_1^*a`$ and $`Q'=f_1^*b`$. For any base point of $`E
 | Base shifted by minus the second point | `(180,247,1)`, `(200,247,1)` |
 | Base shifted by minus their sum | `(100,240,1)`, `(280,240,1)` |
 
-Each pair lies above the required elliptic point in the first quotient. The program also compares the three norm differences and rejects a deliberately empty result for this control. The existence of the pullback comparison over the complex numbers follows from effective degree-one divisors on $`E`$. The displayed coordinates give the control over the finite field.
+Each pair lies above the required elliptic point in the first quotient. The program compares the three norm differences and passes the control through the same four-set norm-screening function as the mixed test. That function retains the explicit control’s base norm triple. The negative option deliberately asserts that this result is empty and is rejected. The existence of the pullback comparison over the complex numbers follows from effective degree-one divisors on $`E`$. The displayed coordinates give the control over the finite field.
 
 ## Attempt the mixed intersection
 

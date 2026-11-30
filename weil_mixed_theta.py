@@ -144,6 +144,11 @@ def plus(a, b, modulus=ORDER):
     return tuple((x+y) % modulus for x, y in zip(a, b, strict=True))
 
 
+def screen_norms(norms, shifts):
+    """Yield base norms whose three translates also occur."""
+    return (norm for norm in norms if all(plus(norm, shift) in norms for shift in shifts))
+
+
 def control(abel_images, fibres, a, b, labels):
     # Search for four split fibres in the known degree-two pullback coset.
     A, B = labels[a], labels[b]
@@ -159,7 +164,7 @@ def control(abel_images, fibres, a, b, labels):
         expected = tuple(scale(shift + ZERO + ZERO, 2) for shift in shifts[1:])
         require(differences == expected,
                 "nonempty control: three norm differences agree on four effective pullback divisors")
-        return a, b, points_by_label[base], divisors
+        return a, b, points_by_label[base], divisors, norms[0], expected
     return None
 
 
@@ -193,25 +198,29 @@ def main():
               for e, pts in fibres.items() if len(pts) == 2 or (len(pts) == 1 and pts[0][0] == 0)}
     witness = next((w for a in markings if (w := control(images, fibres, a, cm(a), labels))), None)
     require(witness is not None, "nonempty control produced four explicit effective degree-two divisors")
-    a, b, base, divisors = witness
+    a, b, base, divisors, control_norm, control_differences = witness
     print("field encoding u+19v; eta, control a, b and base:", eta, a, b, base)
     print("control divisors:", divisors)
-    if args.claim_control_empty:
-        require(witness is None, "deliberately false emptiness test for the nonempty control")
-
     # Necessary norm test on effective degree-two divisors with both points rational.
     # Equality in these three quotients alone does not identify a Jacobian class.
     norm_set = {plus(a, b) for a, b in combinations_with_replacement(images.values(), 2)}
     require(len(points) == 476, f"Fermat rational points: {len(points)}")
     print("unordered rational-support divisors:", len(points) * (len(points) + 1) // 2)
     require(len(norm_set) == 112012, f"distinct degree-two norm triples: {len(norm_set)}")
+    control_shifts = tuple(scale(difference, -1) for difference in control_differences)
+    control_survivors = set(screen_norms(norm_set, control_shifts))
+    require(control_norm in control_survivors,
+            "shared norm screen retains the explicit control's base triple")
+    if args.claim_control_empty:
+        require(not control_survivors, "deliberately false emptiness of the screened control")
+
     counts = []
     for a in markings:
         A, B = labels[a], labels[cm(a)]
         mixed_P = A * 3
         mixed_Q = B + scale(B, 2) + scale(B, 3)
         shifts = tuple(scale(s, -1) for s in (mixed_P, mixed_Q, plus(mixed_P, mixed_Q)))
-        counts.append(sum(all(plus(x, s) in norm_set for s in shifts) for x in norm_set))
+        counts.append(sum(1 for _ in screen_norms(norm_set, shifts)))
     require(sorted(counts) == [0]*4 + [1]*4 + [2]*2 + [5]*2 + [7]*4,
             f"surviving norm triples by marking (sorted): {sorted(counts)}")
 

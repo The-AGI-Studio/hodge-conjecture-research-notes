@@ -1,6 +1,6 @@
 # Cycle 39 · Checking Jacobian comparison matrices in Lean
 
-We used Lean to check the exact matrix arithmetic for the known common point and one mixed candidate in the finite-field model. The three checks for the known point passed, and the mixed candidate failed two of its three checks. This verifies selected arithmetic in the model and leaves the complex intersection and the Hodge conjecture open.
+We used Lean to check the exact matrix arithmetic for the known common point and one mixed candidate in the finite-field model. The three checks for the known point passed, and with a check that trusts Lean's native evaluator, the mixed candidate failed two of its three comparisons. This verifies selected arithmetic in the model and leaves the complex intersection and the Hodge conjecture open.
 
 ## The exact calculation
 

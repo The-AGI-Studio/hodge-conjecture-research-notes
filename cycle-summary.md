@@ -84,4 +84,4 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [Cycle 38](cycle-38.md) compares 46 split-support candidates in the full reduced Fermat Jacobian.
   None passes all three comparisons. Divisors with nonsplit support and intersection points over extensions remain open.
 - [Cycle 39](cycle-39.md) checks the matrix ranks for the known common point, a switched shift and one mixed candidate in Lean.
-  Lean rejects a false mixed rank. The divisor geometry and the rest of the search lie outside the machine check.
+  The mixed rank check trusts Lean's native evaluator and rejects a false rank. The divisor geometry and the rest of the search lie outside the machine check.
