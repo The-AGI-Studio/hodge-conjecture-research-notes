@@ -1,0 +1,63 @@
+# Hodge conjecture research cycle summary
+
+These are research notes by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes. The calculations concern models for known cases of the conjecture.
+
+## From an elliptic product to a simple fourfold
+
+- [Cycle 1](cycle-01.md) recovers both Weil classes of a split fourfold using products of explicit graph-divisor differences.
+  Coordinate divisors alone miss both classes, and reversing the exterior-product sign fails.
+- [Cycle 2](cycle-02.md) tests the sixfold transfer with an auxiliary surface divisor and obtains rank two and determinant four.
+  The product polarization gives rank zero.
+- [Cycle 3](cycle-03.md) changes the fourfold to a product with non-split discriminant and still obtains rank two and determinant four.
+  Its explicit calculation still uses an elliptic product.
+- [Cycle 4](cycle-04.md) tracks four graph-divisor classes under deformation and finds that all four lose divisor type at the two tested parameters.
+  Both degree-four Weil directions keep their Hodge type.
+- [Cycle 5](cycle-05.md) finds replacement divisor factors by pulling back along an isogeny on one rational fibre.
+  Rescaling the old factor without its new cross term fails.
+- [Cycle 6](cycle-06.md) evaluates the sixfold transfer where no isogeny back to the original elliptic product exists.
+  The graph divisor still gives rank two, with the existence of the sixfold inputs supplied by Markman.
+- [Cycle 7](cycle-07.md) checks the Cycle 2 integer transfer in Lean.
+  The program recovers two directions with the graph divisor and zero with the product polarization.
+- [Cycle 8](cycle-08.md) recovers both Weil directions by multiplying divisors from two surface factors.
+  Multiplying the two surface polarizations misses both directions.
+- [Cycle 9](cycle-09.md) checks the deformed transfer from Cycle 6 in Lean.
+  The encoded graph-divisor choices give rank two and the weighted polarization gives zero.
+- [Cycle 10](cycle-10.md) finds a mixed period with a two-dimensional rational endomorphism algebra.
+  The product control has dimension twelve and a nontrivial projector, while the mixed model is simple.
+- [Cycle 11](cycle-11.md) checks the finite endomorphism equations in Lean.
+  They leave two free directions on the mixed model and twelve on the product.
+- [Cycle 12](cycle-12.md) finds that products of divisors span one direction on the simple fourfold and miss both Weil directions.
+  The product model has a fourteen-dimensional span containing both.
+- [Cycle 13](cycle-13.md) checks the divisor-product arithmetic in Lean.
+  The test rejects a fifteenth independent product direction for the product model.
+- [Cycle 14](cycle-14.md) recovers both missing Weil directions on the simple model by the sixfold transfer.
+  The algebraic input is supplied by Markman's result and the surface polarization gives zero.
+- [Cycle 15](cycle-15.md) checks eight finite claims about that transfer in Lean.
+  The weighted-polarization control still has rank zero.
+
+## From the source class to a marked starting period
+
+- [Cycle 16](cycle-16.md) isolates both Weil directions using a polynomial in a field endomorphism.
+  It has rank two in dimension 924, while a simpler operator keeps 452 directions.
+- [Cycle 17](cycle-17.md) checks the projector arithmetic in Lean.
+  The check rejects rank two for the simpler operator.
+- [Cycle 18](cycle-18.md) projects the normalized characteristic class in Markman's genus-three construction.
+  The projected class and one translate are independent, while the polarization cube projects to zero.
+- [Cycle 19](cycle-19.md) checks six arithmetic claims about that projection in Lean.
+  It rejects the claim that the polarization cube yields two independent directions.
+- [Cycle 20](cycle-20.md) identifies the source and target rational Hermitian forms and computes the scale and phase on the Weil generators.
+  The frame change by itself supplies no geometric correspondence carrying a cycle.
+- [Cycle 21](cycle-21.md) checks the frame change in Lean.
+  The wrong partner passes the determinant norm check and fails the pairing check.
+- [Cycle 22](cycle-22.md) tracks both Weil directions along a marked path from the elliptic product to the sixfold over the simple fourfold.
+  A polarized deformation that mixes the field embeddings introduces off-type terms.
+- [Cycle 23](cycle-23.md) checks the path and the failing comparison in Lean.
+  It rejects a zero coefficient for the off-type terms in that comparison.
+- [Cycle 24](cycle-24.md) checks the Hodge types of all seven degree slots in the normalized characteristic-class model.
+  An unrelated degree-four product develops two off-type terms along the same path.
+- [Cycle 25](cycle-25.md) checks the counts, types and midpoint coefficients in Lean.
+  It rejects the assertion that the two cross terms in the comparison have the required type.
+- [Cycle 26](cycle-26.md) puts the Fermat quartic's Jacobian period in the rational frame using three elliptic quotients.
+  A reflected plane fails positivity, and the required sheaf data on the Fermat curve remain open.
+- [Cycle 27](cycle-27.md) checks the marked-period arithmetic in Lean.
+  The reflected plane has one negative direction and fails the three-positive-direction test.
