@@ -104,16 +104,16 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Reversing one shift fails. The complex deduction remains with the independent reviewer.
 
 - [A second mixed quadruple of Fermat theta translates](notes/second-mixed-quadruple-of-fermat-theta-translates.md) tests a new fourth shift and finds zero possible partners at all six finite-field points.
-  The repeated-shift comparison finds all six known partners. The specialization is matched and the complex deduction awaits review.
+  The control finds all six known partners. The geometric comparison has passed independent AI review, and its full independent arithmetic replay remains deferred.
 
 - [Symmetries of the marked Fermat theta translates](notes/symmetries-of-the-marked-fermat-theta-translates.md) reduces the 506 translation orbits to 286 under holomorphic symmetries and 82 when coefficient conjugation is allowed.
-  The axis swap is rejected. Under the larger symmetry group, 80 fourfold cases still need a representative with a recorded complex conclusion.
+  The axis swap is rejected. Three complex fourfold cases are recorded in the repaired account, leaving 79 of the 82 representatives without a conclusion.
 
 - [All fourth shifts through six Fermat theta points](notes/all-fourth-shifts-through-a-fermat-theta-triple.md) tests all 22 fourth shifts after the fixed six-point triple and finds 20 empty intersections and two common points at the same triple point.
   The batch covers 22 of 82 classes under the calculated symmetry action. The new conclusions are confined to the finite-field model.
 
 - [Markman’s hypotheses for the marked Fermat Jacobian](notes/markmans-hypotheses-on-the-fermat-jacobian.md) records which conditions hold and which still need checking, including disjointness of the second family.
-  Two complex fourfold cases are recorded. Of the other 80 classes, 19 are empty in the finite batch, two are nonempty there and 59 lie outside the recorded checks.
+  At that stage two complex fourfold cases were recorded. The subsequent symmetry-note repair accounts for a third, leaving 79 representatives without a complex conclusion.
 
 - [Two Fermat theta intersections at a second place above 19](notes/two-fermat-theta-intersections-at-a-second-place.md) finds both common points at a distinct residue place related by inversion.
   The quarter-turn place gives a witness for the second shift and an inconclusive result for the first, and the successful calculations leave both complex intersections open.
