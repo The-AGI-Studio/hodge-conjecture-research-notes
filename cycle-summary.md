@@ -115,4 +115,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [Markman’s hypotheses for the marked Fermat Jacobian](notes/markmans-hypotheses-on-the-fermat-jacobian.md) records which conditions hold and which still need checking, including disjointness of the second family.
   Two complex fourfold cases are recorded. Of the other 80 classes, 19 are empty in the finite batch, two are nonempty there and 59 lie outside the recorded checks.
 
+- [Two Fermat theta intersections at a second place above 19](notes/two-fermat-theta-intersections-at-a-second-place.md) finds both common points at a distinct residue place related by inversion.
+  The quarter-turn place gives a witness for the second shift and an inconclusive result for the first, and the successful calculations leave both complex intersections open.
+
 [The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.

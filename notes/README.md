@@ -73,6 +73,7 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [Matching the six Fermat points to the specialized divisor equations](specialized-fermat-divisor-equations.md) | Replays the six points and matches the finite equations with the relative family. | The equations supply inputs to the separate complex comparison. |
 | [A second mixed quadruple of Fermat theta translates](second-mixed-quadruple-of-fermat-theta-translates.md) | Tests a different fourth shift at the same six points and matches its specialization. | The complex deduction for this orbit awaits independent review. |
 | [All fourth shifts through six Fermat theta points](all-fourth-shifts-through-a-fermat-theta-triple.md) | Tests all 22 fourth shifts after one triple, finding 20 empty intersections and two exact witnesses. | The new conclusions concern the finite-field model at the chosen place. |
+| [Two Fermat theta intersections at a second place above 19](two-fermat-theta-intersections-at-a-second-place.md) | Finds a common point for each of the two shifts at a distinct residue place and records one witness and one inconclusive test at the quarter-turn place. | The two successful configurations are related by inversion, and their complex status remains open. |
 
 ## What remains over the complex numbers
 
