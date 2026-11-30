@@ -98,3 +98,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   A different marking gives an explicit common point. The note locates both examples relative to Markman’s hypotheses.
 - [Cycle 45](cycle-45.md) finds a place above 19 where the prescribed complex marking reduces to the tested coordinates.
   The proper incidence model compares the four translated divisors. The complex deduction awaits independent review.
+- [Reading the Weil-class and Fermat quartic calculations](notes/reading-the-weil-and-fermat-calculations.md) records the front-page guide and its exact checks.
+  Pull request #2 is open for independent readers.
+- [Matching the six Fermat points to the specialized divisor equations](notes/specialized-fermat-divisor-equations.md) checks the six points and the signs of the shifts.
+  Reversing one shift fails. The complex deduction remains with the independent reviewer.
