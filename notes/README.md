@@ -55,7 +55,7 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [An elliptic restriction of four theta translates](../cycle-32.md) | Checks four theta translates along the cyclically aligned order-five point on the Fermat Jacobian. | The argument treats shifts along one cyclic subgroup. |
 | [Theta restriction arithmetic in Lean](../cycle-33.md) | Checks the fixed-point, torsion and restriction-degree arithmetic in Lean. | The Jacobian geometry is outside Lean. |
 | [The mixed theta intersection criterion](../cycle-35.md) | Specifies a written test for the mixed quadruple using three exact divisor-class comparisons. | The criterion leaves the mixed existence question open. |
-| [Four theta translates on the Fermat quartic](../four-theta-translates-fermat-quartic.md) | Gives the restriction-degree argument for one orbit of four translates. | The argument treats one orbit among 506 and leaves other quadruples and triples to test. |
+| [Four theta translates on the Fermat quartic](../four-theta-translates-fermat-quartic.md) | Gives the restriction-degree argument for one orbit of four translates. | It checks one four-subset orbit and the first family in §9.1. The other geometric requirements remain. |
 
 ## Finite-field searches
 
@@ -69,12 +69,13 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [Conjugate-divisor arithmetic in Lean](../cycle-41.md) | Checks both point counts, the conjugate pair and a nonsplit control matrix in Lean. | The formal statements cover arithmetic, with point counts using the native evaluator. |
 | [A triple intersection in characteristic 19](../cycle-42.md) | Finds six rational triple points for one Fermat reduction and accounts for the full length of six. | The computation treats one marking of the reduced curve. |
 | [Tangent determinants in Lean](../cycle-43.md) | Checks the six tangent determinants and length arithmetic in Lean. | The finite search and geometry lie outside these declarations. |
-| [Matching the six Fermat points to the specialized divisor equations](specialized-fermat-divisor-equations.md) | Replays the six points and matches the finite equations with the relative family. | The complex mixed intersection stays with the independent reviewer. |
+| [Matching the six Fermat points to the specialized divisor equations](specialized-fermat-divisor-equations.md) | Replays the six points and matches the finite equations with the relative family. | The equations supply inputs to the separate complex comparison. |
 
 ## What remains over the complex numbers
 
 | Note | What it shows | Scope |
 | --- | --- | --- |
 | [The geometric obstacles that remain](../cycle-34.md) | Maps all 33 earlier cycles to the exact statements they support and the next missing step. | It is a map of missing arguments, with no new general claim. |
-| [Specialization of the Fermat marking at 19](../cycle-45.md) | Finds a place above 19 where the prescribed complex marking reduces to the tested coordinates. | The deduction about the complex mixed intersection awaits review. |
+| [Specialization of the Fermat marking at 19](../cycle-45.md) | Finds a place above 19 where the prescribed complex marking reduces to the tested coordinates. | This note builds the relative comparison and identifies the place. |
+| [A mixed theta intersection on the Fermat quartic](mixed-theta-translates-of-the-fermat-quartic.md) | Uses proper specialization at 19 to exclude a common point for four specified complex translates. | The argument concerns one mixed orbit for one fixed marking. |
 | [Reading the Weil-class and Fermat quartic calculations](reading-the-weil-and-fermat-calculations.md) | Presents the claim, evidence and reading order proposed for the front page. | The candidate is awaiting independent review. |
