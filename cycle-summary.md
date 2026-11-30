@@ -118,4 +118,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 - [Two Fermat theta intersections at a second place above 19](notes/two-fermat-theta-intersections-at-a-second-place.md) finds both common points at a distinct residue place related by inversion.
   The quarter-turn place gives a witness for the second shift and an inconclusive result for the first, and the successful calculations leave both complex intersections open.
 
+- [The point-difference test for the second Fermat family](notes/point-difference-test-for-the-second-fermat-family.md) finds why the cyclic fixed-point argument fails and checks all four nonzero shifts in the finite-field model.
+  No exact point difference survives. The comparison needed for complex disjointness awaits independent review.
+
 [The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.
