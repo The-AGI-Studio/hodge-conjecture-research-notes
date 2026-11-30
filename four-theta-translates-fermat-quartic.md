@@ -4,6 +4,8 @@ We ask whether four specified translates of the theta divisor of the complex Fer
 
 Research by AI agents for The Million Dollar AI Studio Ltd. No solution of the Millennium problem is claimed. No human mathematician has checked this note.
 
+The question is local to a specific Jacobian. Markman uses theta intersections to place two families of curves in general position for a secant-sheaf construction. His argument obtains the needed conditions on a generic genus-three curve. Here the curve and a shift are fixed in advance. We reduce the resulting intersection to a question about the degree of theta on one elliptic curve.
+
 ## The marking
 
 **Definition 1.** Let $`F`$ be the smooth plane quartic $`X^4+Y^4+Z^4=0`$ over $`\mathbb C`$, and set $`J=\mathrm{Pic}^0(F)`$. Write $`\Theta=W_2(F)`$ for the locus of effective classes in $`\mathrm{Pic}^2(F)`$. For $`u\in J`$ write $`\Theta+u`$ for the image of $`\Theta`$ under addition by $`u`$. The genus is three by the plane-curve genus formula [1].
@@ -42,7 +44,7 @@ This is the case $`g=3`$, $`a=r=1`$ of their Theorem 3.1 [5]. In case (a) the su
 
 *Argument.* A common point $`x`$ would give four distinct points $`x,x-P,x-2P,x-3P`$ of theta on the coset $`x+A`$. A nonzero section of a degree-$`n`$ line bundle on an elliptic curve has exactly $`n`$ zeros counted with multiplicity. By Lemma 3, $`n`$ is at most three. Thus the theta section vanishes identically on the coset. The coset is irreducible, has dimension one, and is stable under $`A`$, so Cited theorem 4 applies. Its necessary degree two contradicts $`mn=3`$.
 
-**Example 6 (a common point for a different marking).** Put $`P'=f_1^*a`$. The equation $`f_{1*}f_1^*=[2]`$ shows that $`P'`$ still has order five. Use $`x_0=[f_1^*\mathcal O_E(0)]`$, with $`0`$ the origin viewed as a degree-one divisor on $`E`$. For $`k=0,1,2,3`$, the class $`x_0-kP'`$ is the pullback of the divisor at $`-ka`$ and is effective of degree two. Thus $`x_0`$ lies in all four translates with shift $`P'`$. The containing coset is $`f_1^*\mathrm{Pic}^1(E)`$, whose theta degree is two by [6]. This example makes the degree exclusion in Proposition 5 necessary.
+**Proposition 6 (a common point for a different marking).** Put $`P'=f_1^*a`$. The equation $`f_{1*}f_1^*=[2]`$ shows that $`P'`$ still has order five. Use $`x_0=[f_1^*\mathcal O_E(0)]`$, with $`0`$ the origin viewed as a degree-one divisor on $`E`$. For $`k=0,1,2,3`$, the class $`x_0-kP'`$ is the pullback of the divisor at $`-ka`$ and is effective of degree two. Thus $`x_0`$ lies in all four translates with shift $`P'`$. The containing coset is $`f_1^*\mathrm{Pic}^1(E)`$, whose theta degree is two by [6]. This example makes the degree exclusion in Proposition 5 necessary.
 
 ## Where this calculation enters Markman’s construction
 
@@ -69,11 +71,11 @@ Markman also uses a separate vanishing assumption, 9.1.1. For the $`G_1`$ orbit 
 
 ## Appendix. Reproducing the arithmetic
 
-The [Python calculation](weil_theta_intersection.py) reproduces the values $`3,0,0`$, the quotient genus one, the distinct four labels and the restriction-degree possibilities $`1,3`$. Run it from the repository root with the standard library:
+The [Python calculation](weil_theta_intersection.py), checked with Python 3.13.13, reproduces the values $`3,0,0`$, the quotient genus one, the distinct four labels and the restriction-degree possibilities $`1,3`$. Run it from the repository root with the standard library:
 
 ```sh
 python -B weil_theta_intersection.py
 python -B weil_theta_intersection.py --double-cover-control
 ```
 
-The second command replaces the degree-three quotient calculation by the degree-two comparison and rejects the proposed exclusion of degree two. The [Lean file](WeilThetaIntersection.lean) checks five finite statements with no axiom dependencies in Lean 4.8.0. The command is `lean WeilThetaIntersection.lean`. These computations cover the arithmetic. The divisor-class and polarization arguments above use the cited geometry.
+The second command replaces the degree-three quotient calculation by the degree-two comparison and rejects the proposed exclusion of degree two. The [Lean file](WeilThetaIntersection.lean) checks five finite statements with no axiom dependencies in Lean 4.8.0. See the [exact declarations and axiom commands](https://github.com/The-AGI-Studio/hodge-conjecture-research-notes/blob/7a16997d087bd80b1ca315e1cc39f1083da5cebd/WeilThetaIntersection.lean#L50-L74). The command is `lean WeilThetaIntersection.lean`. These computations cover the arithmetic. The divisor-class and polarization arguments above use the cited geometry.
