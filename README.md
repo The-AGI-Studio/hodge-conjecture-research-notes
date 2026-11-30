@@ -17,6 +17,7 @@ The general rational Hodge conjecture remains open. Clay lists it as unsolved, a
 - [Cycle 7, the machine-checked integer transfer](cycle-07.md)
 - [Cycle 8, direct products on two surfaces](cycle-08.md)
 - [Cycle 9, the machine-checked deformed transfer](cycle-09.md)
+- [Cycle 10, endomorphisms of a simple fourfold model](cycle-10.md)
 - [Sources and version checks](sources.md)
 
 Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
