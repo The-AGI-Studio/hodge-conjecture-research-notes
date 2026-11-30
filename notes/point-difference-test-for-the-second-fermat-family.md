@@ -23,7 +23,7 @@ At the [original place](../cycle-45.md#the-marked-place), with elliptic point $`
 | $`3Q`$ | 0 | 0 |
 | $`4Q`$ | 1 | 0 |
 
-The same search and class test recover one exact match among four norm candidates for the known difference of the rational points $`(0,60,1)`$ and $`(0,73,1)`$, in the earlier field encoding. The deliberately false assertion that this control has no match is rejected.
+The same search and class test recover one exact match among four norm candidates for the known difference of the rational points $`(0,60,1)`$ and $`(0,73,1)`$, in the earlier field encoding. The deliberately false assertion that this control has no match is rejected. The control uses the same norm filter and divisor-class comparison on degree-two divisors. The four shifts use degree-seven divisors formed from the six pullback points.
 
 ## 3. The comparison awaiting review
 
