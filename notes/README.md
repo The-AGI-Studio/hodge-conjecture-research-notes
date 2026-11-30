@@ -72,6 +72,7 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [Tangent determinants in Lean](../cycle-43.md) | Checks the six tangent determinants and length arithmetic in Lean. | The finite search and geometry lie outside these declarations. |
 | [Matching the six Fermat points to the specialized divisor equations](specialized-fermat-divisor-equations.md) | Replays the six points and matches the finite equations with the relative family. | The equations supply inputs to the separate complex comparison. |
 | [A second mixed quadruple of Fermat theta translates](second-mixed-quadruple-of-fermat-theta-translates.md) | Tests a different fourth shift at the same six points and matches its specialization. | The complex deduction for this orbit awaits independent review. |
+| [All fourth shifts through six Fermat theta points](all-fourth-shifts-through-a-fermat-theta-triple.md) | Tests all 22 fourth shifts after one triple, finding 20 empty intersections and two exact witnesses. | The new conclusions concern the finite-field model at the chosen place. |
 
 ## What remains over the complex numbers
 
@@ -79,5 +80,5 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | --- | --- | --- |
 | [The geometric obstacles that remain](../cycle-34.md) | Maps all 33 earlier cycles to the exact statements they support and the next missing step. | It is a map of missing arguments, with no new general claim. |
 | [Specialization of the Fermat marking at 19](../cycle-45.md) | Finds a place above 19 where the prescribed complex marking reduces to the tested coordinates. | This note builds the relative comparison and identifies the place. |
-| [A mixed theta intersection on the Fermat quartic](mixed-theta-translates-of-the-fermat-quartic.md) | Uses proper specialization at 19 to exclude a common point for four specified complex translates. | The argument concerns one mixed orbit for one fixed marking. |
+| [A mixed theta intersection on the Fermat quartic](mixed-theta-translates-of-the-fermat-quartic.md) | For one specified choice of shifts on the Fermat quartic’s Jacobian, four translated copies of its theta divisor have no common point, as required for one configuration in Markman’s construction. | A limited literature search did not find this exact marked intersection. Its priority in the literature remains unresolved. |
 | [Reading the Weil-class and Fermat quartic calculations](reading-the-weil-and-fermat-calculations.md) | Presents the claim, evidence and reading order proposed for the front page. | The candidate is awaiting independent review. |
