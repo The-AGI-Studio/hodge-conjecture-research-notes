@@ -69,3 +69,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The finite checks pass for the chosen pair, and 92 triple and 506 quadruple theta-intersection tests remain.
 - [Cycle 31](cycle-31.md) checks the five-torsion grid, failing pairs and intersection-label counts in Lean.
   It rejects the claim that an elliptic projection with only five points still has twenty-five.
+- [Cycle 32](cycle-32.md) checks four theta translates along the cyclically aligned order-five point on the Fermat Jacobian.
+  The intersection is empty by the degree test, and the degree-two comparison has a common point.

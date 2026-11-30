@@ -1,0 +1,29 @@
+# Cycle 32 · Four theta translates on the Fermat Jacobian
+
+We checked whether four shifted copies of the theta divisor on the Fermat Jacobian have a point in common. For the cyclically aligned choice of the order-five point, the degree calculation gives an empty intersection, while a point from a different elliptic quotient gives a shared point. This checks one of the intersections needed for the Fermat construction and leaves the other tests open.
+
+## Fix the marked point and the four translates
+
+Use the Fermat quartic $`F:x^4+y^4+z^4=0`$ over $`\mathbb C`$, its Jacobian $`J`$, and the three sign-quotient maps $`f_j:F\to E_j`$ from [Cycle 30](cycle-30.md). Complete the square elliptic markings by choosing the first and transporting it to the other two along $`\rho:[x:y:z]\mapsto[y:z:x]`$. Use the induced isomorphisms of the Jacobians of the elliptic quotients, so origins on the quotient curves play no role. These are coherent choices of the markings used to define $`P`$ in Cycle 30. The calculation concerns this choice of $`P`$.
+
+The map $`\Phi=(f_{1*},f_{2*},f_{3*})`$ identifies the five-torsion with the product of the three elliptic five-torsion groups. In the coherent markings $`\rho`$ permutes those factors cyclically, and the three components of $`\Phi(P)`$ all have label $`(1,0)`$. Thus $`P`$ has order five and is fixed by $`\rho`$. Use $`\Theta=W_2(F)`$ in $`\mathrm{Pic}^2(F)`$, so theta translates are defined by addition of elements of $`J`$. This common normalization gives the intersection from Markman's Assumption 9.2.1(1). [Beauville, Example 3, 2014](https://www.numdam.org/article/JEP_2014__1__101_0.pdf) · [Markman, §9, arXiv v2](https://arxiv.org/html/2502.03415v2#S9)
+
+## Compute a restriction degree and test the intersection
+
+The projective fixed points of $`\rho`$ are the three eigenlines $`[1:1:1]`$, $`[1:\zeta:\zeta^2]`$ and $`[1:\zeta^2:\zeta]`$, where $`\zeta`$ is a primitive cubic root of unity. The Fermat polynomial has values $`3,0,0`$ at these representatives. The degree-three quotient $`f:F\to D=F/\langle\rho\rangle`$ therefore has two ramification points, both of index three. Riemann–Hurwitz gives $`4=3(2g(D)-2)+4`$, so $`g(D)=1`$. Set $`A=f^*\mathrm{Jac}(D)\subset J`$. On divisor classes the cover gives $`f^*f_*=1+\rho+\rho^2`$, by summing the points in each fibre with multiplicity. Since $`\rho(P)=P`$ and $`3\cdot2=1\pmod 5`$, we have $`P=f^*([2]f_*P)\in A`$.
+
+The Jacobian polarization on the integral cohomology lattice of the curve is its cup pairing. Pullback of degree-zero line bundles induces cohomological pullback on this lattice by the exponential sequence. The cup pairing on the pulled-back classes from $`H^1(D,\mathbb Z)`$ scales by $`\deg(f)=3`$, by integration of the pulled-back top class. Equivalently, pulling back the theta line bundle along $`f^*:\mathrm{Jac}(D)\to J`$ gives degree three. Write $`m`$ for the degree of $`f^*`$ onto $`A`$ and $`n`$ for the degree of the theta line bundle restricted to $`A`$. Both are positive and $`mn=3`$. Thus $`n\in\{1,3\}`$. Translation preserves this degree on every coset of $`A`$. [Mumford, Jacobian polarizations and duality, §2](https://www.dam.brown.edu/people/mumford/alg_geom/papers/1974a--PrymVar-I-NC.pdf)
+
+If a point $`x`$ belongs to the four translates, then $`x,x-P,x-2P,x-3P`$ are four distinct zeros of theta on the elliptic coset $`x+A`$. A nonzero section of a degree-$`n`$ line bundle on an elliptic curve has $`n`$ zeros counted with multiplicity. Here $`n\leq 3`$, so the whole coset would have to be contained in $`\Theta`$.
+
+Ciliberto, Mendes Lopes and Pardini classify such cosets by applying their Theorem 3.1 with dimensions $`g=3`$, $`a=r=1`$. In case (a), the elliptic subgroup comes from a double cover of a genus-one curve. Riemann–Hurwitz gives four branch points, and the ramified pullback is injective with theta restriction of degree two. In case (b), the subgroup is the elliptic Prym of an étale double cover of a genus-two curve. Its restricted theta polarization is twice its principal polarization, again giving degree two. These are both incompatible with $`mn=3`$. The obstruction gives the following exact certificate for the chosen marked point, using the cited geometry. [Ciliberto, Mendes Lopes and Pardini, Theorem 3.1, 2014 author manuscript](https://arpi.unipi.it/retrieve/e0d6c92c-8d16-fcf8-e053-d805fe0aa794/AbSub8.pdf#page=8) · [Borówka, Theorem 6](https://link.springer.com/article/10.1007/s10231-015-0527-6) · [Mumford, §3, Corollary 2](https://www.dam.brown.edu/people/mumford/alg_geom/papers/1974a--PrymVar-I-NC.pdf)
+
+```math
+\Theta\cap(\Theta+P)\cap(\Theta+2P)\cap(\Theta+3P)=\varnothing.
+```
+
+## A point in the failing comparison
+
+Use the degree-two sign quotient $`f_1:F\to E_1`$ and let $`P'=f_1^*(a_1)`$. The norm composed with pullback is multiplication by two, so $`P'`$ still has order five. In $`\mathrm{Pic}^2(F)`$ take the point $`x_0=[f_1^*\mathcal O_{E_1}(0)]`$, where $`0`$ denotes the origin as a divisor of degree one. For $`k=0,1,2,3`$, the class $`x_0-kP'`$ is the pullback of the effective degree-one divisor at $`-ka_1`$, so $`x_0`$ belongs to all four translates. In this comparison the containing coset is $`f_1^*\mathrm{Pic}^1(E_1)`$. Its restriction degree is two, which shows why the coset exclusion is required.
+
+Run [the finite calculations](weil_theta_intersection.py) with `python -B weil_theta_intersection.py`. The option `--double-cover-control` fails the degree-two exclusion. The code checks the fixed-point values, quotient genus inputs, torsion labels and degree factors. The source-based arguments explain how these numbers constrain the geometric intersection. The same argument covers the other four-element subsets of this one cyclic subgroup by translation. The other quadruple representatives, triples, curve intersections and the sheaf construction remain to be checked.
