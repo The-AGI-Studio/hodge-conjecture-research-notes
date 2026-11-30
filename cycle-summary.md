@@ -87,3 +87,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The mixed rank check trusts Lean's native evaluator and rejects a false rank. The divisor geometry and the rest of the search lie outside the machine check.
 - [Cycle 40](cycle-40.md) adds 63,840 conjugate pairs and checks all 124 surviving base-field candidates in the full Jacobian.
   The nonsplit control passes and no mixed candidate passes all three tests. Intersection points over larger fields remain open.
+- [Cycle 41](cycle-41.md) checks both point counts, the conjugate pair and a nonsplit control matrix in Lean.
+  The point counts trust the native evaluator, and kernel reduction rejects a false control rank. The mixed search remains separate.
