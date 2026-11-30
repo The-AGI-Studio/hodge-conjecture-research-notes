@@ -10,6 +10,7 @@ The general rational Hodge conjecture remains open. Clay lists it as unsolved, a
 - [Cycle 1, ranked research directions and the split fourfold calculation](cycle-01.md)
 - [Exact calculation in Python](weil_fourfold.py)
 - [Cycle 2, the sixfold-to-fourfold transfer](cycle-02.md)
+- [Cycle 3, the transfer on a non-split fourfold](cycle-03.md)
 - [Sources and version checks](sources.md)
 
 Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
