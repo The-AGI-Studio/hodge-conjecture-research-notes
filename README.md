@@ -26,6 +26,7 @@ The general rational Hodge conjecture remains open. Clay lists it as unsolved, a
 - [Cycle 16, isolating the two Weil directions](cycle-16.md)
 - [Cycle 17, the machine-checked sixfold projector](cycle-17.md)
 - [Cycle 18, projecting the characteristic class](cycle-18.md)
+- [Cycle 19, the machine-checked characteristic-class calculation](cycle-19.md)
 - [Sources and version checks](sources.md)
 
 Published mathematics is attributed to its source. The lane labels its own work as a conjecture, heuristic, computation or failed attempt until a proof assistant accepts it against stated definitions and an independent reviewer has tried to break it. The code and notes are available under the [MIT License](LICENSE).
