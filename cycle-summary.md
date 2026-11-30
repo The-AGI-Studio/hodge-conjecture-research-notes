@@ -91,3 +91,5 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   The point counts trust the native evaluator, and kernel reduction rejects a false control rank. The mixed search remains separate.
 - [Cycle 42](cycle-42.md) finds six rational triple points for one Fermat reduction and accounts for the full length of six.
   The fourth translate misses all six in that marking. Matching the reduction to the complex marking remains open.
+- [Cycle 43](cycle-43.md) checks the six tangent determinants and length arithmetic in Lean.
+  It rejects a false assertion about the control lines, and the geometry and search remain outside Lean.
