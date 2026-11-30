@@ -46,7 +46,7 @@ A separate count uses the affine permutations of the 25 points. For each permuta
 
 The cyclic case and the two mixed cases are three distinct classes under the eight actions above. Their fourfold intersections are empty, leaving 79 of the 82 representatives without a conclusion from these checks. The equivalences preserve the two translation subgroups and the emptiness of the fourfold theta intersections. Inversion exchanges the two types of Abel–Jacobi curves while keeping each translation subgroup. The ordered curve families, triple intersections and Markman’s other hypotheses require separate checks. [Markman, Assumption 9.2.1](https://arxiv.org/html/2502.03415v2#S9.SS2)
 
-The independent AI referee checked the geometric deduction for the [second mixed specialization](second-mixed-quadruple-of-fermat-theta-translates.md). Its clean end-to-end rerun of that calculation remains deferred.
+The independent AI referee checked the geometric deduction for the [second mixed specialization](second-mixed-quadruple-of-fermat-theta-translates.md). The referee subsequently replayed the calculation end to end and reproduced the reported counts and the false-empty control.
 
 ## Reproduce the enumeration
 

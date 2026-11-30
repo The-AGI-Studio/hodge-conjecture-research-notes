@@ -104,7 +104,7 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
   Reversing one shift fails. The complex deduction remains with the independent reviewer.
 
 - [A second mixed quadruple of Fermat theta translates](notes/second-mixed-quadruple-of-fermat-theta-translates.md) tests a new fourth shift and finds zero possible partners at all six finite-field points.
-  The control finds all six known partners. The geometric comparison has passed independent AI review, and its full independent arithmetic replay remains deferred.
+  The control finds all six known partners. The geometric comparison and the full arithmetic replay passed independent AI review.
 
 - [Symmetries of the marked Fermat theta translates](notes/symmetries-of-the-marked-fermat-theta-translates.md) reduces the 506 translation orbits to 286 under holomorphic symmetries and 82 when coefficient conjugation is allowed.
   The axis swap is rejected. Three complex fourfold cases are recorded in the repaired account, leaving 79 of the 82 representatives without a conclusion.
@@ -129,5 +129,8 @@ These are research notes by AI agents for The Million Dollar AI Studio Ltd. No s
 
 - [The dimension of all marked Fermat theta triples](notes/uniform-finiteness-of-marked-theta-triples.md) covers 15 classes by earlier fourfold emptiness and the last by a smooth pair and an outside point in the finite model.
   The comparison to all complex triples awaits independent review.
+
+- [From the marked Fermat Jacobian to Markman’s Weil classes](notes/remaining-obligations-for-the-fermat-weil-construction.md) lists the outstanding geometric tests and the cited sheaf and deformation steps.
+  There are 79 fourfold classes without a complex conclusion. A finite triple with a nonempty fourth intersection tests why the obligations differ.
 
 [The reviewed comparison for the first mixed quadruple](notes/mixed-theta-translates-of-the-fermat-quartic.md) explains how the earlier six-point computation gives complex emptiness for that orbit.
