@@ -1,6 +1,10 @@
 """Match the four tested differences to the original specialization of Q."""
 
 from argparse import ArgumentParser
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from check_second_family_point_differences import compare_points
 from check_second_fermat_place import ORIGINAL, SECOND_PLACE, verify_residue
