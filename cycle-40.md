@@ -1,6 +1,6 @@
 # Cycle 40 · Adding conjugate pairs to the Fermat search
 
-We extended the finite-field model so a divisor could be made from two points that are exchanged by the field's symmetry. The known common point using such pairs passed, and the mixed search found no common point defined over the base field in any of the sixteen markings. This covers every degree-two divisor defined over the base field of this model and leaves the complex intersection open.
+We extended the finite-field model so a divisor could be made from two points that are exchanged by the field's symmetry. The known common point using such pairs passed, and the mixed search found no common point defined over the base field in any of the sixteen markings. This covers every effective degree-two divisor on the model quartic defined over the base field and leaves the complex intersection open.
 
 ## Which divisors enter the search
 
