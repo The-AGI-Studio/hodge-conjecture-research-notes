@@ -1,6 +1,6 @@
 # Cycle 2 · How the sixfold transfers its Weil classes
 
-30 November 2026. Reading notes and an exact computation. The algebraic transfer is due to Schoen. The lane's calculation checks its rank in an explicit basis.
+30 November 2026. Reading notes and an exact computation. Schoen’s 1998 paper supplies the intersection-and-pushforward method and proves its application in the field Q(√−3). Markman uses the method for arbitrary imaginary quadratic fields in Corollary 1.6.1 and ICM §11.5. The calculation below checks the transfer rank in an explicit basis.
 
 ## From a fourfold to a split sixfold
 
